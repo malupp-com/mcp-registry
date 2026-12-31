@@ -1,0 +1,22 @@
+name: whatscook
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - recipes
+    - meal-planning
+    - remote
+about:
+  title: WhatsCook
+  description: Plan meals from your own saved recipes and keep your household shopping list up to date
+  icon: https://raw.githubusercontent.com/malupp-com/whatscook-mcp/main/assets/logo-400.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.whatscook.app
+oauth:
+  - provider: whatscook
+    secret: whatscook.personal_access_token
+    env: WHATSCOOK_PERSONAL_ACCESS_TOKEN
